@@ -1,0 +1,34 @@
+<mat-card>
+  <mat-card-title>Upload Files</mat-card-title>
+  <mat-card-content>
+    <p><strong>Session:</strong> {{ sessionId || '—' }}</p>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Return Type</mat-label>
+      <mat-select formControlName="returnType">
+        <mat-option value="GSTR2A">GSTR-2A</mat-option>
+        <mat-option value="GSTR2B">GSTR-2B</mat-option>
+        <mat-option value="GSTR1">GSTR-1</mat-option>
+        <mat-option value="PurchaseRegister">Purchase Register</mat-option>
+        <mat-option value="SalesRegister">Sales Register</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <input type="file" (change)="onFileSelected($event)" multiple />
+
+    <div *ngIf="selectedFiles.length > 0" class="file-list">
+      <p>Selected files:</p>
+      <ul>
+        <li *ngFor="let f of selectedFiles">{{ f.name }} ({{ f.size }} bytes)</li>
+      </ul>
+    </div>
+
+    <div style="margin-top:12px;">
+      <button mat-raised-button color="primary" (click)="upload()" [disabled]="isSubmitting">
+        {{ isSubmitting ? 'Uploading...' : 'Upload' }}
+      </button>
+    </div>
+
+    <mat-progress-bar *ngIf="isSubmitting" mode="determinate" [value]="progressPercent" style="margin-top:12px"></mat-progress-bar>
+  </mat-card-content>
+</mat-card>

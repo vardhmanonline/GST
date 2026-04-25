@@ -1,0 +1,6 @@
+@GSTRecon.API_HostAddress = http://localhost:5131
+
+GET {{GSTRecon.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

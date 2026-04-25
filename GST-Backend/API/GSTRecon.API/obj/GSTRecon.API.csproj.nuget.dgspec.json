@@ -1,0 +1,346 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Vardhman Jain\\GST\\API\\GSTRecon.API\\GSTRecon.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Vardhman Jain\\GST\\API\\GSTRecon.API\\GSTRecon.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Vardhman Jain\\GST\\API\\GSTRecon.API\\GSTRecon.API.csproj",
+        "projectName": "GSTRecon.API",
+        "projectPath": "C:\\Users\\Vardhman Jain\\GST\\API\\GSTRecon.API\\GSTRecon.API.csproj",
+        "packagesPath": "C:\\Users\\Vardhman Jain\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Vardhman Jain\\GST\\API\\GSTRecon.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Vardhman Jain\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://artifactory.cicd.ss.frontlineeducation.com/artifactory/api/nuget/fl-private-nuget-virtual": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\GSTRecon.Application.csproj": {
+                "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\GSTRecon.Application.csproj"
+              },
+              "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj": {
+                "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj"
+              },
+              "C:\\Users\\Vardhman Jain\\GST\\Infrastructure\\GSTRecon.Infrastructure\\GSTRecon.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Infrastructure\\GSTRecon.Infrastructure\\GSTRecon.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Hangfire.AspNetCore": {
+              "target": "Package",
+              "version": "[1.8.23, )"
+            },
+            "Hangfire.SqlServer": {
+              "target": "Package",
+              "version": "[1.8.23, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\GSTRecon.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\GSTRecon.Application.csproj",
+        "projectName": "GSTRecon.Application",
+        "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\GSTRecon.Application.csproj",
+        "packagesPath": "C:\\Users\\Vardhman Jain\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Vardhman Jain\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://artifactory.cicd.ss.frontlineeducation.com/artifactory/api/nuget/fl-private-nuget-virtual": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj": {
+                "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.1.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj",
+        "projectName": "GSTRecon.Domain",
+        "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj",
+        "packagesPath": "C:\\Users\\Vardhman Jain\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Vardhman Jain\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://artifactory.cicd.ss.frontlineeducation.com/artifactory/api/nuget/fl-private-nuget-virtual": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Vardhman Jain\\GST\\Infrastructure\\GSTRecon.Infrastructure\\GSTRecon.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Vardhman Jain\\GST\\Infrastructure\\GSTRecon.Infrastructure\\GSTRecon.Infrastructure.csproj",
+        "projectName": "GSTRecon.Infrastructure",
+        "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Infrastructure\\GSTRecon.Infrastructure\\GSTRecon.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Vardhman Jain\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Vardhman Jain\\GST\\Infrastructure\\GSTRecon.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Vardhman Jain\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://artifactory.cicd.ss.frontlineeducation.com/artifactory/api/nuget/fl-private-nuget-virtual": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\GSTRecon.Application.csproj": {
+                "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Application\\GSTRecon.Application\\GSTRecon.Application.csproj"
+              },
+              "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj": {
+                "projectPath": "C:\\Users\\Vardhman Jain\\GST\\Domain\\GSTRecon.Domain\\GSTRecon.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.105.0, )"
+            },
+            "CsvHelper": {
+              "target": "Package",
+              "version": "[33.1.0, )"
+            },
+            "Hangfire.Core": {
+              "target": "Package",
+              "version": "[1.8.23, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\bin\Debug\net8.0\GSTRecon.Infrastructure.deps.json
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\bin\Debug\net8.0\GSTRecon.Infrastructure.dll
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\bin\Debug\net8.0\GSTRecon.Infrastructure.pdb
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\bin\Debug\net8.0\GSTRecon.Application.dll
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\bin\Debug\net8.0\GSTRecon.Domain.dll
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\bin\Debug\net8.0\GSTRecon.Application.pdb
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\bin\Debug\net8.0\GSTRecon.Domain.pdb
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.Infrastructure.AssemblyInfo.cs
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.CEC8C7DA.Up2Date
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.Infrastructure.dll
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\refint\GSTRecon.Infrastructure.dll
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\GSTRecon.Infrastructure.pdb
+C:\Users\Vardhman Jain\GST\Infrastructure\GSTRecon.Infrastructure\obj\Debug\net8.0\ref\GSTRecon.Infrastructure.dll

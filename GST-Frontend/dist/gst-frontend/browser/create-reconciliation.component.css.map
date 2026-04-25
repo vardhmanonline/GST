@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/modules/reconciliation/components/create-reconciliation.component.scss"],
+  "sourcesContent": ["mat-card { max-width: 840px; margin: 24px auto; }\r\n.full-width { width: 100%; display: block; margin-bottom: 12px; }\r\n.actions { margin-top: 12px; display:flex; gap:8px; }\r\n"],
+  "mappings": ";AAAA;AAAW,aAAA;AAAkB,UAAA,KAAA;;AAC7B,CAAA;AAAc,SAAA;AAAa,WAAA;AAAgB,iBAAA;;AAC3C,CAAA;AAAW,cAAA;AAAkB,WAAA;AAAc,OAAA;;",
+  "names": []
+}

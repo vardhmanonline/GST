@@ -1,0 +1,11 @@
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\bin\Debug\net8.0\GSTRecon.Domain.deps.json
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\bin\Debug\net8.0\GSTRecon.Domain.dll
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\bin\Debug\net8.0\GSTRecon.Domain.pdb
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\GSTRecon.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\GSTRecon.Domain.AssemblyInfoInputs.cache
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\GSTRecon.Domain.AssemblyInfo.cs
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\GSTRecon.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\GSTRecon.Domain.dll
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\refint\GSTRecon.Domain.dll
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\GSTRecon.Domain.pdb
+C:\Users\Vardhman Jain\GST\Domain\GSTRecon.Domain\obj\Debug\net8.0\ref\GSTRecon.Domain.dll

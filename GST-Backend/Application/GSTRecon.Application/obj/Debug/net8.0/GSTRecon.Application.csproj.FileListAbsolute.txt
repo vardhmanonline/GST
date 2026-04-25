@@ -1,0 +1,15 @@
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\bin\Debug\net8.0\GSTRecon.Application.deps.json
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\bin\Debug\net8.0\GSTRecon.Application.dll
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\bin\Debug\net8.0\GSTRecon.Application.pdb
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\bin\Debug\net8.0\GSTRecon.Domain.dll
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\bin\Debug\net8.0\GSTRecon.Domain.pdb
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.Application.csproj.AssemblyReference.cache
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.Application.AssemblyInfoInputs.cache
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.Application.AssemblyInfo.cs
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.Application.csproj.CoreCompileInputs.cache
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.3C3565C7.Up2Date
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.Application.dll
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\refint\GSTRecon.Application.dll
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\GSTRecon.Application.pdb
+C:\Users\Vardhman Jain\GST\Application\GSTRecon.Application\obj\Debug\net8.0\ref\GSTRecon.Application.dll

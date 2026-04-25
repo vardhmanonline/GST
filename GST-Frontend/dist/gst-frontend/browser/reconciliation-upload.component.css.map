@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/modules/reconciliation/components/reconciliation-upload.component.scss"],
+  "sourcesContent": ["form {\r\n  display: grid;\r\n  gap: 12px;\r\n}\r\n\r\nmat-form-field {\r\n  width: 320px;\r\n}\r\n\r\nbutton {\r\n  width: fit-content;\r\n}\r\n"],
+  "mappings": ";AAAA;AACE,WAAA;AACA,OAAA;;AAGF;AACE,SAAA;;AAGF;AACE,SAAA;;",
+  "names": []
+}
